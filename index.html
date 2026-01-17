@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PitchSlap</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="logo-container">
+      <div class="logo-text">PitchSlap</div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="directory">
+    <div class="page-aura"></div>
+
+    <div class="directory-inner">
+      <h1 class="directory-heading">
+        Drop your startup idea. Get reality.
+      </h1>
+
+      <div class="search-box">
+        <textarea
+          id="idea"
+          placeholder="Describe your startup idea in 2 to 3 lines. Press Cmd or Ctrl + Enter to submit."
+          rows="4"
+          style="position: relative; z-index: 2;"
+        ></textarea>
+        <div class="aura" style="pointer-events: none; z-index: 1;"></div>
+      </div>
+
+      <div id="output" class="results"></div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 PitchSlap</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
